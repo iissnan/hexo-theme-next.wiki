@@ -19,19 +19,21 @@
 - [x] Add Google site verification meta.
 - [x] Add Google/Baidu analytics.
 
-## Release 3.0
+## Release 0.3.0
 
 - [x] Motion design.
 - [x] Expandable information area.
 
+## Release 0.4.0
+
+- [ ] Category support.
+- [ ] New Gallery design.
+- [ ] TIT - Theme in theme.
+
 
 ## TODO
 
-- [ ] Category support.
-- [ ] TIT - Theme in theme.
-- [ ] New Gallery design.
 - [ ] Add a search using [swiftype](https://swiftype.com)
 - [ ] Home page.
 - [ ] HTML5 Please
 - [ ] Add [typicons.font](https://github.com/stephenhutchings/typicons.font).
-
