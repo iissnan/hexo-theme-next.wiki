@@ -26,9 +26,9 @@
 
 ## Release 0.4.0
 
-- [ ] Category support.
+- [x] Category support.
 - [ ] New Gallery design.
-- [ ] TIT - Theme in theme.
+- [x] TIT - Theme in theme. First theme - Mist.
 
 
 ## TODO
