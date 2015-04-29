@@ -29,11 +29,13 @@
 - [x] Category support.
 - [ ] New Gallery design.
 - [x] TIT - Theme in theme. First theme - Mist.
+- [x] Add a search using [swiftype](https://swiftype.com) (Thanks to [@lzlun129](https://github.com/lzlun129))
 
+## Release 0.5.0
+
+- [ ] TIT - Dark theme.
 
 ## TODO
-
-- [ ] Add a search using [swiftype](https://swiftype.com)
 - [ ] Home page.
 - [ ] HTML5 Please
 - [ ] Add [typicons.font](https://github.com/stephenhutchings/typicons.font).
