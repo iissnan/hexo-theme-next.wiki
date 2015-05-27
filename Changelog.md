@@ -31,6 +31,11 @@
 - [x] TIT - Theme in theme. First theme - Mist.
 - [x] Add a search using [swiftype](https://swiftype.com) (Thanks to [@lzlun129](https://github.com/lzlun129))
 
+### Release 0.4.1
+
+- [ ] Various bug fixing.
+- [ ] Improve search design.
+
 ## Release 0.5.0
 
 - [ ] TIT - Dark theme.
