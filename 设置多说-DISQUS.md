@@ -9,6 +9,7 @@
 ```
 duoshuo_shortname: your-duoshuo-shortname
 ```
+（注）duoshuo short name: 你的多说二级域名去掉 .duoshuo.com 部分
 
 ## 使用 [Disqus](https://disqus.com)
 
