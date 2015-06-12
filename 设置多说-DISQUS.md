@@ -7,7 +7,7 @@
 1. 使用多说前需要先在 [多说](http://duoshuo.com/) 创建一个站点。具体步骤如下：
 
     1. 登录后在首页选择 “我要安装”。
-    1. 创建站点，填写站点相关信息。注意，多说域名 这一览填写的即是你的 `duoshuo_shortname`。
+    1. 创建站点，填写站点相关信息。注意，_多说域名_ 这一栏填写的即是你的 `duoshuo_shortname`。
 
 1. 编辑**站点**的 `_config.yml` ，添加 `duoshuo_shortname` 字段，设置如下
 
@@ -15,6 +15,9 @@
     duoshuo_shortname: your-duoshuo-shortname
     ```
     （注）duoshuo short name: 你的多说二级域名去掉 .duoshuo.com 部分
+
+
+***
 
 ## 使用 [Disqus](https://disqus.com)
 
