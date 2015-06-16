@@ -1,4 +1,4 @@
-在站点的配置文件中增加
+在**站点**的 `_config.yml`中增加
 
 ```
 swiftype_key: your-swiftype-key
