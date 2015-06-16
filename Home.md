@@ -1,5 +1,7 @@
 Welcome to the hexo-theme-next wiki!
 
+## 5 Minutes Setup
+
 ## 常见问题
 
 - 文章截断 （阅读全文）
