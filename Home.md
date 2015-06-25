@@ -1,3 +1,4 @@
+
 Welcome to the hexo-theme-next wiki!
 
 ## 5 Minutes Setup
