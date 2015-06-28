@@ -26,3 +26,7 @@
 ```
 disqus_shortname: your-disqus-shortname
 ```
+需要取消评论，在md文件的front-matter中增加
+```
+comments: false
+```
