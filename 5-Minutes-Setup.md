@@ -38,6 +38,13 @@ $ git clone https://github.com/iissnan/hexo-theme-next themes/next
 - Russian (ru)
 - German (de)
 
+例如选用正体中文，则配置为：
+
+```yml
+language: zh-hk
+```
+
+
 ### 菜单
 
 菜单配置在 **主题配置文件** 的 `menu`。 默认支持的菜单项有：
@@ -49,9 +56,7 @@ $ git clone https://github.com/iissnan/hexo-theme-next themes/next
 - `tags`
 - `commonweal`
 
-TODO: 
-  1. 新增菜单项
-  1. 站点运行在子目录时的菜单配置
+若你的站点运行在子目录中，请将链接前缀的 `/` 去掉。
 
 ### 侧栏设置
 
@@ -85,3 +90,40 @@ TODO:
 
 
 ## 第三方服务
+
+### 多说
+
+使用多说评论，仅需在 **站点配置文件** 中新增 `duoshuo_shortname` 字段，值设置成你的多说 `short-name`。
+需要注意的是此处的 `shortname` 不是你的多说登录的 id，详细见 [设置多说与DISQUS](https://github.com/iissnan/hexo-theme-next/wiki/%E8%AE%BE%E7%BD%AE%E5%A4%9A%E8%AF%B4-DISQUS)
+
+### DISQUS
+
+DISQUS 的配置与多说类似，仅需提供 `shortname`，并添加 `disqus_shortname` 字段。
+
+
+### Swiftype 搜索
+
+使用 Swiftype 之前需要前往 Swiftype 配置一个搜索引擎。
+然后，编辑 **站点配置文件**，新增 `swiftype_key` 字段，值为你的 swiftype 搜索引擎的 key。
+
+
+### 百度统计
+
+编辑 **站点配置文件**，新增字段 `baidu_analytics` 字段，值设置成你的百度统计脚本id。
+需要注意的是，此 百度分析id 位于你百度统计脚本中，并非你的百度统计id。统计脚本类似于：
+
+```js
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "//hm.baidu.com/hm.js?50c15455e37f70aea674ff4a663eef27";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+```
+
+其中 `hm.js?` 后面那串即是你的百度统计脚本id。
+
+------------------
+
+[主题配置参考](https://github.com/iissnan/hexo-theme-next/wiki/%E4%B8%BB%E9%A2%98%E9%85%8D%E7%BD%AE%E5%8F%82%E8%80%83)
