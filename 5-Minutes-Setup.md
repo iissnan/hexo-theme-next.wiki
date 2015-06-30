@@ -14,7 +14,7 @@ $ cd your-hexo-site
 $ git clone https://github.com/iissnan/hexo-theme-next themes/next
 ```
 
-### 启用 Next 主题
+### 启用 NexT 主题
 
 克隆完成后，打开 站点配置文件，找到 `theme` 字段，并将其值更改为 `next`。
 
@@ -22,31 +22,66 @@ $ git clone https://github.com/iissnan/hexo-theme-next themes/next
 
 ## 主题设定
 
-### 侧边栏
+### Mist
+> Mist 是 NexT 主题的第一款主题中的主题
 
-#### 头像设置
+启用 Mist 仅需在 **主题配置文件** 中将 `#scheme: Mist` 前面的注释去掉即可。
 
-编辑**站点**的 `_config.yml`，新增字段 `avatar`， 值设置成头像的链接地址。
+### 语言
+
+编辑 **站点配置文件**，将 `language` 设置成你所需要的语言。可用的语言如下：
+
+- English (default)
+- 中文简体 (zh-Hans)
+- French (fr-FR)
+- 正体中文 (zh-hk/zh-tw)
+- Russian (ru)
+- German (de)
+
+### 菜单
+
+菜单配置在 **主题配置文件** 的 `menu`。 默认支持的菜单项有：
+
+- `home` 
+- `categories`
+- `about`
+- `archives`
+- `tags`
+- `commonweal`
+
+TODO: 
+  1. 新增菜单项
+  1. 站点运行在子目录时的菜单配置
+
+### 侧栏设置
+
+默认情况下，侧栏仅在文章页面（拥有目录列表）时才显示。可以通过修改 **主题配置文件** 中的 `sidebar` 字段来控制侧栏的行为。
+支持的选项有：
+
+- `post`  - 默认行为
+- `always`  - 在所有页面中都显示
+- `hide`    - 在所有页面中都隐藏（可以手动展开）
+
+### 作者头像
+
+编辑 **站点配置文件** ，新增字段 `avatar`， 值设置成头像的链接地址。
 
 其中，头像的链接地址可以是：
 
 * 完整的互联网 URL，例如：`https://avatars1.githubusercontent.com/u/32269?v=3&s=460`
 * 站点内的地址，例如：   <br />
-`/uploads/avatar.jpg` 需要将你的头像图片放置在 站点的 `source/uploads/`（可能需要新建uploads目录）   <br />
-`/images/avatar.jpg` 需要将你的头像图片放置在 主题的 `source/images/` 目录下。
+`/uploads/avatar.jpg`  - 需要将你的头像图片放置在 站点的 `source/uploads/`（可能需要新建uploads目录）   <br />
+`/images/avatar.jpg`   - 需要将你的头像图片放置在 主题的 `source/images/` 目录下。
 
 
-#### 作者设置
+### 作者名称
 
-编辑**站点**的 `_config.yml`，新增字段 `author`， 值设置成你的昵称。
+编辑 **站点配置文件**，设置 `author` 为你的昵称。
 
 
-#### 站点描述设置
+### 站点描述设置
 
-编辑**站点**的 `_config.yml`，找到 `description` 字段， 值设置成你的站点描述。
-
-其中，站点描述可以是你喜欢的一句签名:)
-
+编辑 **站点配置文件**，设置 `description` 字段为你的站点描述。站点描述可以是你喜欢的一句签名:)
 
 
 ## 第三方服务
