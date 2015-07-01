@@ -36,6 +36,14 @@
 - [x] Various bug fixing.
 - [x] Improve search design.
 
+### Release 0.4.4
+
+- [ ] Bugs Fixing
+
+### Release 0.4.5
+
+- [ ] Built-in tag for `blockquote-center` and `full-image` style
+
 ## Release 0.5.0
 
 - [ ] TIT - Dark theme.
