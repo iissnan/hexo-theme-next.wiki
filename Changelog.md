@@ -49,6 +49,7 @@
 - [ ] TIT - Dark theme.
 
 ## TODO
+- [ ] Data visualization (High priority)
 - [ ] Home page.
 - [ ] HTML5 Please
 - [ ] Add [typicons.font](https://github.com/stephenhutchings/typicons.font).
