@@ -4,7 +4,7 @@ NexT 使用 [IcoMoon](http://icomoon.io) 的服务为主题提供四套内建的
 
 1. 在 [IcoMoon] (http://icomoon.io)挑选图标，并生成对应的字体文件。假设你的字体文件命名为 `foo` 。需要注意的是，生成字体的文件名 `icomoon` 不要更改。
 2. 在 `source/fonts/` 目录下新建一个目录，名称以 `icon-` 开头加上 `foo` ，即 `source/fonts/icon-foo`。
-3. 在 `source/css/_fonts/` 目录下新建一个 `styl` 文件，名字为 `icon-foo.styl`。将 IcoMoon 提供的样式文件迁移到这个 `styl` 文件中。请参看内置的文件。
+3. 在 `source/css/_common/_fonts/` 目录下新建一个 `styl` 文件，名字为 `icon-foo.styl`。将 IcoMoon 提供的样式文件迁移到这个 `styl` 文件中。请参看内置的文件。
 
     |class               | usage                |
     |:-------------------|:---------------------|
