@@ -38,11 +38,37 @@
 
 ### Release 0.4.4
 
-- [ ] Bugs Fixing
+- [x] Bugs Fixing
 
 ### Release 0.4.5
 
-- [ ] Built-in tag for `blockquote-center` and `full-image` style
+- [x] Built-in tag for `blockquote-center` and `full-image` style.
+
+#### 0.4.5.2
+
+**New Features:**
+- [x] New Language: Portuguese. [PR #413](https://github.com/iissnan/hexo-theme-next/pull/413)
+- [x] [Breaking Change]Remove customize icon fonts. Use FontAwesome instead.
+- [x] Facebook SDK support. [PR #410](https://github.com/iissnan/hexo-theme-next/pull/410)
+- [x] Title for Fancybox images. [PR #379](https://github.com/iissnan/hexo-theme-next/pull/379)
+- [x] Enable Fancybox image gallery. [PR #416](https://github.com/iissnan/hexo-theme-next/pull/416)
+- [x] Keywords. [PR #370](https://github.com/iissnan/hexo-theme-next/pull/370)
+- [x] Custom Logo for Default Scheme.
+- [x] Remove "Microsoft Jhenghei" font.
+- [x] New layout width(900px) for devices whose viewport is larger than 1600px
+- [x] Reduce default font size from 16px to 14px
+- [x] Use 360 font library for `zh-Hans` users.
+- [x] Add alias for existing tag plugins.
+- [x] Add PingFang font.
+- [x] New tag plugin `grouppicture` (Experiment)
+
+**Bugs:**
+
+- [x] Refactor motion scripts to improve performance.
+- [x] Add padding for comments section.
+- [x] Overflow scrolling bugs on mobile devices.
+- [x] Other minor UI improvement for Mist theme.
+
 
 ## Release 0.5.0
 
