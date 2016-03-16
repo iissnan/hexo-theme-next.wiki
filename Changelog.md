@@ -76,6 +76,6 @@
 
 ## TODO
 - [ ] Data visualization (High priority)
-- [ ] Home page.
+- [x] Home Page - [NexT Documentations](http://theme-next.iissnan.com)
 - [ ] HTML5 Please
 - [ ] ~~Add [typicons.font](https://github.com/stephenhutchings/typicons.font).~~
