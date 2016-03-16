@@ -70,11 +70,14 @@
 - [x] Other minor UI improvement for Mist theme.
 
 
-## Release 0.5.0
+## Release 5.0.0
 
-- [ ] TIT - Dark theme.
+- [ ] Pisces Scheme
+- [ ] Bugs Fixing 
+
 
 ## TODO
+- [ ] TIT - Dark theme.
 - [ ] Data visualization (High priority)
 - [x] Home Page - [NexT Documentations](http://theme-next.iissnan.com)
 - [ ] HTML5 Please
