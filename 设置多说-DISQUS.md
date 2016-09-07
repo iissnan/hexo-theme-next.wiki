@@ -23,7 +23,7 @@
 
 ## 使用 [Disqus](https://disqus.com)
 
-编辑**站点和主题的**的 `_config.yml` ，添加 `disqus_shortname` 字段（先搜索，如果有就不用），设置如下
+编辑**站点和主题**的 `_config.yml` ，添加 `disqus_shortname` 字段（先搜索，如果有就不用），设置如下
 
 ```
 disqus_shortname: your-disqus-shortname
