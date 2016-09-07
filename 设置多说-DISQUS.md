@@ -1,4 +1,4 @@
-添加 多说 或者 Disqus 第三方评论系统。当同时设置了 多说 和 Disqus 时，优先选择多说。
+添加 多说 或者 Disqus 第三方评论系统。当同时设置了 多说 和 Disqus 时，优先选择多说。建议选择使用多说，因为通过chrome debug分析，目前（2016-09-07）Disque设置之后要加载很长时间，即使在本地都要加载几分钟直至超时。
 
 > NexT 主题为多说提供了一套自定义的样式。
 
@@ -23,7 +23,7 @@
 
 ## 使用 [Disqus](https://disqus.com)
 
-编辑**站点**的 `_config.yml` ，添加 `disqus_shortname` 字段，设置如下
+编辑**站点和主题的**的 `_config.yml` ，添加 `disqus_shortname` 字段（先搜索，如果有就不用），设置如下
 
 ```
 disqus_shortname: your-disqus-shortname
