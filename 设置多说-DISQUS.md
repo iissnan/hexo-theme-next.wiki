@@ -9,12 +9,14 @@
     1. 登录后在首页选择 “我要安装”。
     1. 创建站点，填写站点相关信息。注意，_多说域名_ 这一栏填写的即是你的 `duoshuo_shortname`。
 
-1. 编辑**站点**的 `_config.yml` _注意，不是主题的`_config.yml`文件_ ，添加 `duoshuo_shortname` 字段，设置如下
+1. 编辑**站点和主题的** `_config.yml` 添加 `duoshuo_shortname` 字段（先搜索，如果有就不用），设置如下
 
     ```
     duoshuo_shortname: your-duoshuo-shortname
     ```
-    （注）duoshuo short name: 你的多说二级域名去掉 .duoshuo.com 部分
+    （注）duoshuo short name: 你的多说二级域名去掉 .duoshuo.com 部分,如下：
+![duoshuo comment](http://od3p9hvyr.bkt.clouddn.com/duoshuo_comment.jpg)
+
 
 
 ***
