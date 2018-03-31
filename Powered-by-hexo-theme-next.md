@@ -5,6 +5,7 @@ Add your site to the bottom of this list, highlighting any features that may ser
  - Source code: https://github.com/iissnan/iissnan.github.com
  - Features:
    - Theme: https://github.com/iissnan/hexo-theme-next
+
 ## hexo-theme-next(6.0)
  - Site: https://theme-next.org/
  - Source code: 
@@ -13,6 +14,6 @@ Add your site to the bottom of this list, highlighting any features that may ser
 
 ## Canux CHENG blog
  - Site: http://canuxcheng.com/
- - Source code: https://github.com/crazy-canux/blog_pelican
+ - Source code: https://github.com/crazy-canux/blog_hexo
  - Features:
    - Theme: https://github.com/crazy-canux/hexo-theme-canux
